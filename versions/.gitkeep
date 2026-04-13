@@ -1,0 +1,17 @@
+# 版本备份目录
+
+此目录用于保存 SKILL.md 的历史版本备份。
+
+文件命名格式：SKILL_vX.Y.Z.md
+
+例如：
+- SKILL_v1.0.0.md
+- SKILL_v2.0.0.md
+- SKILL_v2.1.0.md
+
+这些备份文件用于：
+1. 版本对比（diff）
+2. 回滚到历史版本
+3. 追溯变更历史
+
+注意：此目录由 `scripts/generate_changelog.py` 自动管理，无需手动维护。
